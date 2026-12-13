@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ogroudneymunch.github.io/southmount/sitemap.xml

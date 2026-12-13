@@ -1,0 +1,4482 @@
+{
+ "eia": {
+  "source_url": "https://api.eia.gov/v2/electricity/retail-sales/data/?frequency=annual&data%5B0%5D=sales&length=5000&start=2015&facets%5Bstateid%5D%5B%5D=VA&facets%5Bstateid%5D%5B%5D=US&facets%5Bsectorid%5D%5B%5D=COM&facets%5Bsectorid%5D%5B%5D=ALL",
+  "page": "https://www.eia.gov/opendata/browser/electricity/retail-sales",
+  "retrieved": "2026-12-08",
+  "units": "million kilowatt hours",
+  "rows": [
+   {
+    "period": "2025",
+    "stateid": "US",
+    "stateDescription": "U.S. Total",
+    "sectorid": "ALL",
+    "sectorName": "all sectors",
+    "sales": "4079909.35378",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "US",
+    "stateDescription": "U.S. Total",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "1503309.99083",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "VA",
+    "stateDescription": "Virginia",
+    "sectorid": "ALL",
+    "sectorName": "all sectors",
+    "sales": "147590.48101",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "VA",
+    "stateDescription": "Virginia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "86624.448",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "US",
+    "stateDescription": "U.S. Total",
+    "sectorid": "ALL",
+    "sectorName": "all sectors",
+    "sales": "3975381.83162",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "US",
+    "stateDescription": "U.S. Total",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "1450941.21609",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "VA",
+    "stateDescription": "Virginia",
+    "sectorid": "ALL",
+    "sectorName": "all sectors",
+    "sales": "138044.772",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "VA",
+    "stateDescription": "Virginia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "78710.66201",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "US",
+    "stateDescription": "U.S. Total",
+    "sectorid": "ALL",
+    "sectorName": "all sectors",
+    "sales": "3874253.3622",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "US",
+    "stateDescription": "U.S. Total",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "1408108.75515",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "VA",
+    "stateDescription": "Virginia",
+    "sectorid": "ALL",
+    "sectorName": "all sectors",
+    "sales": "132318.50501",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "VA",
+    "stateDescription": "Virginia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "73807.03499",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "US",
+    "stateDescription": "U.S. Total",
+    "sectorid": "ALL",
+    "sectorName": "all sectors",
+    "sales": "3927169.06933",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "US",
+    "stateDescription": "U.S. Total",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "1390872.81287",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "VA",
+    "stateDescription": "Virginia",
+    "sectorid": "ALL",
+    "sectorName": "all sectors",
+    "sales": "132264.61703",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "VA",
+    "stateDescription": "Virginia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "68556.08201",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "US",
+    "stateDescription": "U.S. Total",
+    "sectorid": "ALL",
+    "sectorName": "all sectors",
+    "sales": "3805874.25317",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "US",
+    "stateDescription": "U.S. Total",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "1328439.49815",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "VA",
+    "stateDescription": "Virginia",
+    "sectorid": "ALL",
+    "sectorName": "all sectors",
+    "sales": "125245.19598",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "VA",
+    "stateDescription": "Virginia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "58723.97799",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "US",
+    "stateDescription": "U.S. Total",
+    "sectorid": "ALL",
+    "sectorName": "all sectors",
+    "sales": "3717674.48088",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "US",
+    "stateDescription": "U.S. Total",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "1287439.5831",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "VA",
+    "stateDescription": "Virginia",
+    "sectorid": "ALL",
+    "sectorName": "all sectors",
+    "sales": "117254.388",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "VA",
+    "stateDescription": "Virginia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "53526.846",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "US",
+    "stateDescription": "U.S. Total",
+    "sectorid": "ALL",
+    "sectorName": "all sectors",
+    "sales": "3811150.46304",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "US",
+    "stateDescription": "U.S. Total",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "1360876.55503",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "VA",
+    "stateDescription": "Virginia",
+    "sectorid": "ALL",
+    "sectorName": "all sectors",
+    "sales": "118435.37999",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "VA",
+    "stateDescription": "Virginia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "53981.176",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2018",
+    "stateid": "US",
+    "stateDescription": "U.S. Total",
+    "sectorid": "ALL",
+    "sectorName": "all sectors",
+    "sales": "3859185.26084",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2018",
+    "stateid": "US",
+    "stateDescription": "U.S. Total",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "1381754.84497",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2018",
+    "stateid": "VA",
+    "stateDescription": "Virginia",
+    "sectorid": "ALL",
+    "sectorName": "all sectors",
+    "sales": "118166.34802",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2018",
+    "stateid": "VA",
+    "stateDescription": "Virginia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "52268.21101",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2017",
+    "stateid": "US",
+    "stateDescription": "U.S. Total",
+    "sectorid": "ALL",
+    "sectorName": "all sectors",
+    "sales": "3723355.97399",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2017",
+    "stateid": "US",
+    "stateDescription": "U.S. Total",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "1352887.69391",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2017",
+    "stateid": "VA",
+    "stateDescription": "Virginia",
+    "sectorid": "ALL",
+    "sectorName": "all sectors",
+    "sales": "111529.73201",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2017",
+    "stateid": "VA",
+    "stateDescription": "Virginia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "50200.525",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2016",
+    "stateid": "US",
+    "stateDescription": "U.S. Total",
+    "sectorid": "ALL",
+    "sectorName": "all sectors",
+    "sales": "3762461.6298",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2016",
+    "stateid": "US",
+    "stateDescription": "U.S. Total",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "1367191.38589",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2016",
+    "stateid": "VA",
+    "stateDescription": "Virginia",
+    "sectorid": "ALL",
+    "sectorName": "all sectors",
+    "sales": "112280.66501",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2016",
+    "stateid": "VA",
+    "stateDescription": "Virginia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "49263.847",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2015",
+    "stateid": "US",
+    "stateDescription": "U.S. Total",
+    "sectorid": "ALL",
+    "sectorName": "all sectors",
+    "sales": "3758992.38936",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2015",
+    "stateid": "US",
+    "stateDescription": "U.S. Total",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "1360751.52664",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2015",
+    "stateid": "VA",
+    "stateDescription": "Virginia",
+    "sectorid": "ALL",
+    "sectorName": "all sectors",
+    "sales": "112009.04499",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2015",
+    "stateid": "VA",
+    "stateDescription": "Virginia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "48347.03699",
+    "sales-units": "million kilowatt hours"
+   }
+  ]
+ },
+ "eia_states": {
+  "source_url": "https://api.eia.gov/v2/electricity/retail-sales/data/?frequency=annual&data%5B0%5D=sales&length=5000&start=2019&facets%5Bsectorid%5D%5B%5D=COM",
+  "page": "https://www.eia.gov/opendata/browser/electricity/retail-sales",
+  "retrieved": "2026-12-08",
+  "units": "million kilowatt hours",
+  "rows": [
+   {
+    "period": "2025",
+    "stateid": "AK",
+    "stateDescription": "Alaska",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "2596.92297",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "AL",
+    "stateDescription": "Alabama",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "22839.66099",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "AR",
+    "stateDescription": "Arkansas",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "11947.038",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "AZ",
+    "stateDescription": "Arizona",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "37618.66199",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "CA",
+    "stateDescription": "California",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "114170.50199",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "CO",
+    "stateDescription": "Colorado",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "20935.87799",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "CT",
+    "stateDescription": "Connecticut",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "11633.31201",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "DC",
+    "stateDescription": "District of Columbia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "7229.275",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "DE",
+    "stateDescription": "Delaware",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "4278.78399",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "ENC",
+    "stateDescription": "East North Central",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "190817.37498",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "ESC",
+    "stateDescription": "East South Central",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "94467.35701",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "FL",
+    "stateDescription": "Florida",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "100376.46701",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "GA",
+    "stateDescription": "Georgia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "57126.29099",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "HI",
+    "stateDescription": "Hawaii",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "2825.578",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "IA",
+    "stateDescription": "Iowa",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "13630.61001",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "ID",
+    "stateDescription": "Idaho",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "7088.618",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "IL",
+    "stateDescription": "Illinois",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "46384.69598",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "IN",
+    "stateDescription": "Indiana",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "25638.533",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "KS",
+    "stateDescription": "Kansas",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "16247.18498",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "KY",
+    "stateDescription": "Kentucky",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "20786.17401",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "LA",
+    "stateDescription": "Louisiana",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "23994.491",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "MA",
+    "stateDescription": "Massachusetts",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "24436.176",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "MAT",
+    "stateDescription": "Middle Atlantic",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "149508.73199",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "MD",
+    "stateDescription": "Maryland",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "27706.48202",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "ME",
+    "stateDescription": "Maine",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "4069.211",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "MI",
+    "stateDescription": "Michigan",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "37334.367",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "MN",
+    "stateDescription": "Minnesota",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "22808.844",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "MO",
+    "stateDescription": "Missouri",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "30379.80597",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "MS",
+    "stateDescription": "Mississippi",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "14361.37701",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "MT",
+    "stateDescription": "Montana",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "5129.08501",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "MTN",
+    "stateDescription": "Mountain",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "114820.30501",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "NC",
+    "stateDescription": "North Carolina",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "50222.032",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "ND",
+    "stateDescription": "North Dakota",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "11486.45601",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "NE",
+    "stateDescription": "Nebraska",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "14977.93799",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "NEW",
+    "stateDescription": "New England",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "50009.57301",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "NH",
+    "stateDescription": "New Hampshire",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "4229.351",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "NJ",
+    "stateDescription": "New Jersey",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "37013.96099",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "NM",
+    "stateDescription": "New Mexico",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "9381.24101",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "NV",
+    "stateDescription": "Nevada",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "14265.60801",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "NY",
+    "stateDescription": "New York",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "72188.65299",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "OH",
+    "stateDescription": "Ohio",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "57726.54001",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "OK",
+    "stateDescription": "Oklahoma",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "27330.05097",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "OR",
+    "stateDescription": "Oregon",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "29769.00199",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "PA",
+    "stateDescription": "Pennsylvania",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "40306.118",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "PACC",
+    "stateDescription": "Pacific Contiguous",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "177241.30096",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "PACN",
+    "stateDescription": "Pacific Noncontiguous",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "5422.50097",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "RI",
+    "stateDescription": "Rhode Island",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "3651.639",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "SAT",
+    "stateDescription": "South Atlantic",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "368055.26501",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "SC",
+    "stateDescription": "South Carolina",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "26477.782",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "SD",
+    "stateDescription": "South Dakota",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "5482.15399",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "TN",
+    "stateDescription": "Tennessee",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "36480.145",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "TX",
+    "stateDescription": "Texas",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "174683.00897",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "US",
+    "stateDescription": "U.S. Total",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "1503309.99083",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "UT",
+    "stateDescription": "Utah",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "14752.509",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "VA",
+    "stateDescription": "Virginia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "86624.448",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "VT",
+    "stateDescription": "Vermont",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "1989.884",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "WA",
+    "stateDescription": "Washington",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "33301.79699",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "WI",
+    "stateDescription": "Wisconsin",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "23733.239",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "WNC",
+    "stateDescription": "West North Central",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "115012.99295",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "WSC",
+    "stateDescription": "West South Central",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "237954.58895",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "WV",
+    "stateDescription": "West Virginia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "8013.704",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2025",
+    "stateid": "WY",
+    "stateDescription": "Wyoming",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "5648.704",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "AK",
+    "stateDescription": "Alaska",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "2603.67399",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "AL",
+    "stateDescription": "Alabama",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "22861.62001",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "AR",
+    "stateDescription": "Arkansas",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "11789.053",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "AZ",
+    "stateDescription": "Arizona",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "36100.15601",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "CA",
+    "stateDescription": "California",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "115125.59498",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "CO",
+    "stateDescription": "Colorado",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "21171.639",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "CT",
+    "stateDescription": "Connecticut",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "11662.707",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "DC",
+    "stateDescription": "District of Columbia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "7193.294",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "DE",
+    "stateDescription": "Delaware",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "4282.22",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "ENC",
+    "stateDescription": "East North Central",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "180204.828",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "ESC",
+    "stateDescription": "East South Central",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "93344.24302",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "FL",
+    "stateDescription": "Florida",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "99197.47202",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "GA",
+    "stateDescription": "Georgia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "55172.68301",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "HI",
+    "stateDescription": "Hawaii",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "2830.166",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "IA",
+    "stateDescription": "Iowa",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "12814.98901",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "ID",
+    "stateDescription": "Idaho",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "6963.67",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "IL",
+    "stateDescription": "Illinois",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "45240.21401",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "IN",
+    "stateDescription": "Indiana",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "23663.90002",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "KS",
+    "stateDescription": "Kansas",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "15790.72004",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "KY",
+    "stateDescription": "Kentucky",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "20314.41498",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "LA",
+    "stateDescription": "Louisiana",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "23651.89099",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "MA",
+    "stateDescription": "Massachusetts",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "23489.38999",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "MAT",
+    "stateDescription": "Middle Atlantic",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "146688.01801",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "MD",
+    "stateDescription": "Maryland",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "27773.337",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "ME",
+    "stateDescription": "Maine",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "4117.961",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "MI",
+    "stateDescription": "Michigan",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "37190.84499",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "MN",
+    "stateDescription": "Minnesota",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "22468.437",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "MO",
+    "stateDescription": "Missouri",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "29569.76901",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "MS",
+    "stateDescription": "Mississippi",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "14172.16502",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "MT",
+    "stateDescription": "Montana",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "5034.278",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "MTN",
+    "stateDescription": "Mountain",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "112525.41402",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "NC",
+    "stateDescription": "North Carolina",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "49524.26898",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "ND",
+    "stateDescription": "North Dakota",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "11309.33401",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "NE",
+    "stateDescription": "Nebraska",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "12885.12502",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "NEW",
+    "stateDescription": "New England",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "48993.66798",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "NH",
+    "stateDescription": "New Hampshire",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "4105.167",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "NJ",
+    "stateDescription": "New Jersey",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "37086.50399",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "NM",
+    "stateDescription": "New Mexico",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "9592.789",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "NV",
+    "stateDescription": "Nevada",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "14259.288",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "NY",
+    "stateDescription": "New York",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "71053.178",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "OH",
+    "stateDescription": "Ohio",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "50813.61",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "OK",
+    "stateDescription": "Oklahoma",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "25412.39101",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "OR",
+    "stateDescription": "Oregon",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "24662.444",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "PA",
+    "stateDescription": "Pennsylvania",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "38548.33602",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "PACC",
+    "stateDescription": "Pacific Contiguous",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "172889.78498",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "PACN",
+    "stateDescription": "Pacific Noncontiguous",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "5433.83999",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "RI",
+    "stateDescription": "Rhode Island",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "3666.32",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "SAT",
+    "stateDescription": "South Atlantic",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "355825.24601",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "SC",
+    "stateDescription": "South Carolina",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "26306.224",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "SD",
+    "stateDescription": "South Dakota",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "5111.478",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "TN",
+    "stateDescription": "Tennessee",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "35996.04301",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "TX",
+    "stateDescription": "Texas",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "164232.987",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "US",
+    "stateDescription": "U.S. Total",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "1450941.21609",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "UT",
+    "stateDescription": "Utah",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "14128.942",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "VA",
+    "stateDescription": "Virginia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "78710.66201",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "VT",
+    "stateDescription": "Vermont",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "1952.12299",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "WA",
+    "stateDescription": "Washington",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "33101.74601",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "WI",
+    "stateDescription": "Wisconsin",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "23296.25898",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "WNC",
+    "stateDescription": "West North Central",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "109949.85209",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "WSC",
+    "stateDescription": "West South Central",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "225086.322",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "WV",
+    "stateDescription": "West Virginia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "7665.085",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2024",
+    "stateid": "WY",
+    "stateDescription": "Wyoming",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "5274.65201",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "AK",
+    "stateDescription": "Alaska",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "2602.872",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "AL",
+    "stateDescription": "Alabama",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "22213.49399",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "AR",
+    "stateDescription": "Arkansas",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "11694.05699",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "AZ",
+    "stateDescription": "Arizona",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "32619.67999",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "CA",
+    "stateDescription": "California",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "112935.56601",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "CO",
+    "stateDescription": "Colorado",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "20697.72801",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "CT",
+    "stateDescription": "Connecticut",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "11373.59101",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "DC",
+    "stateDescription": "District of Columbia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "7030.204",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "DE",
+    "stateDescription": "Delaware",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "4148.502",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "ENC",
+    "stateDescription": "East North Central",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "174691.17103",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "ESC",
+    "stateDescription": "East South Central",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "90842.105",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "FL",
+    "stateDescription": "Florida",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "97255.44301",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "GA",
+    "stateDescription": "Georgia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "51404.67102",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "HI",
+    "stateDescription": "Hawaii",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "2798.995",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "IA",
+    "stateDescription": "Iowa",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "12600.92401",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "ID",
+    "stateDescription": "Idaho",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "6842.096",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "IL",
+    "stateDescription": "Illinois",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "45576.29001",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "IN",
+    "stateDescription": "Indiana",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "23016.436",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "KS",
+    "stateDescription": "Kansas",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "15727.254",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "KY",
+    "stateDescription": "Kentucky",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "19303.242",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "LA",
+    "stateDescription": "Louisiana",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "23743.18101",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "MA",
+    "stateDescription": "Massachusetts",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "24275.567",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "MAT",
+    "stateDescription": "Middle Atlantic",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "143307.205",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "MD",
+    "stateDescription": "Maryland",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "27061.701",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "ME",
+    "stateDescription": "Maine",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "4017.144",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "MI",
+    "stateDescription": "Michigan",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "36534.33401",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "MN",
+    "stateDescription": "Minnesota",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "22613.85603",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "MO",
+    "stateDescription": "Missouri",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "29174.38201",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "MS",
+    "stateDescription": "Mississippi",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "14230.94401",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "MT",
+    "stateDescription": "Montana",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "5063.035",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "MTN",
+    "stateDescription": "Mountain",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "105322.67602",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "NC",
+    "stateDescription": "North Carolina",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "48196.90599",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "ND",
+    "stateDescription": "North Dakota",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "10854.668",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "NE",
+    "stateDescription": "Nebraska",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "11260.55401",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "NEW",
+    "stateDescription": "New England",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "49271.09002",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "NH",
+    "stateDescription": "New Hampshire",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "4050.619",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "NJ",
+    "stateDescription": "New Jersey",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "36082.758",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "NM",
+    "stateDescription": "New Mexico",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "9349.407",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "NV",
+    "stateDescription": "Nevada",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "12366.84601",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "NY",
+    "stateDescription": "New York",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "71422.18399",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "OH",
+    "stateDescription": "Ohio",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "46351.29101",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "OK",
+    "stateDescription": "Oklahoma",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "23117.48701",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "OR",
+    "stateDescription": "Oregon",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "23084.137",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "PA",
+    "stateDescription": "Pennsylvania",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "35802.26301",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "PACC",
+    "stateDescription": "Pacific Contiguous",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "166389.345",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "PACN",
+    "stateDescription": "Pacific Noncontiguous",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "5401.86701",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "RI",
+    "stateDescription": "Rhode Island",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "3650.57399",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "SAT",
+    "stateDescription": "South Atlantic",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "341272.25801",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "SC",
+    "stateDescription": "South Carolina",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "25193.823",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "SD",
+    "stateDescription": "South Dakota",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "5032.84099",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "TN",
+    "stateDescription": "Tennessee",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "35094.425",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "TX",
+    "stateDescription": "Texas",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "165791.83401",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "US",
+    "stateDescription": "U.S. Total",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "1408108.75515",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "UT",
+    "stateDescription": "Utah",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "13337.953",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "VA",
+    "stateDescription": "Virginia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "73807.03499",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "VT",
+    "stateDescription": "Vermont",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "1903.59501",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "WA",
+    "stateDescription": "Washington",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "30369.64199",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "WI",
+    "stateDescription": "Wisconsin",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "23212.82",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "WNC",
+    "stateDescription": "West North Central",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "107264.47905",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "WSC",
+    "stateDescription": "West South Central",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "224346.55902",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "WV",
+    "stateDescription": "West Virginia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "7173.973",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2023",
+    "stateid": "WY",
+    "stateDescription": "Wyoming",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "5045.93101",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "AK",
+    "stateDescription": "Alaska",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "2575.918",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "AL",
+    "stateDescription": "Alabama",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "22391.06799",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "AR",
+    "stateDescription": "Arkansas",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "11786.52499",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "AZ",
+    "stateDescription": "Arizona",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "31507.06999",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "CA",
+    "stateDescription": "California",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "114141.384",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "CO",
+    "stateDescription": "Colorado",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "21059.41898",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "CT",
+    "stateDescription": "Connecticut",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "11625.823",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "DC",
+    "stateDescription": "District of Columbia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "7290.077",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "DE",
+    "stateDescription": "Delaware",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "4298.80599",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "ENC",
+    "stateDescription": "East North Central",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "177245.43696",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "ESC",
+    "stateDescription": "East South Central",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "91874.15799",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "FL",
+    "stateDescription": "Florida",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "96864.074",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "GA",
+    "stateDescription": "Georgia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "49540.77399",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "HI",
+    "stateDescription": "Hawaii",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "2837.85",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "IA",
+    "stateDescription": "Iowa",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "12470.07199",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "ID",
+    "stateDescription": "Idaho",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "6836.725",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "IL",
+    "stateDescription": "Illinois",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "47119.806",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "IN",
+    "stateDescription": "Indiana",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "23493.75897",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "KS",
+    "stateDescription": "Kansas",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "15781.38399",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "KY",
+    "stateDescription": "Kentucky",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "19674.006",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "LA",
+    "stateDescription": "Louisiana",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "23540.241",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "MA",
+    "stateDescription": "Massachusetts",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "24443.65901",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "MAT",
+    "stateDescription": "Middle Atlantic",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "146798.67299",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "MD",
+    "stateDescription": "Maryland",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "27623.35801",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "ME",
+    "stateDescription": "Maine",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "4129.399",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "MI",
+    "stateDescription": "Michigan",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "37114.401",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "MN",
+    "stateDescription": "Minnesota",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "22548.588",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "MO",
+    "stateDescription": "Missouri",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "29790.51998",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "MS",
+    "stateDescription": "Mississippi",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "14089.632",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "MT",
+    "stateDescription": "Montana",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "5019.65899",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "MTN",
+    "stateDescription": "Mountain",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "102415.89995",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "NC",
+    "stateDescription": "North Carolina",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "49228.797",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "ND",
+    "stateDescription": "North Dakota",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "8392.425",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "NE",
+    "stateDescription": "Nebraska",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "9618.75501",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "NEW",
+    "stateDescription": "New England",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "49945.514",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "NH",
+    "stateDescription": "New Hampshire",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "4084.62499",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "NJ",
+    "stateDescription": "New Jersey",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "37374.037",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "NM",
+    "stateDescription": "New Mexico",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "9084.02199",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "NV",
+    "stateDescription": "Nevada",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "12427.663",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "NY",
+    "stateDescription": "New York",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "72205.589",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "OH",
+    "stateDescription": "Ohio",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "46090.80299",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "OK",
+    "stateDescription": "Oklahoma",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "22211.52599",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "OR",
+    "stateDescription": "Oregon",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "16654.57599",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "PA",
+    "stateDescription": "Pennsylvania",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "37219.04699",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "PACC",
+    "stateDescription": "Pacific Contiguous",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "160576.40798",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "PACN",
+    "stateDescription": "Pacific Noncontiguous",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "5413.768",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "RI",
+    "stateDescription": "Rhode Island",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "3745.633",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "SAT",
+    "stateDescription": "South Atlantic",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "334807.62802",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "SC",
+    "stateDescription": "South Carolina",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "24130.625",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "SD",
+    "stateDescription": "South Dakota",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "4936.093",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "TN",
+    "stateDescription": "Tennessee",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "35719.45201",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "TX",
+    "stateDescription": "Texas",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "160719.19804",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "US",
+    "stateDescription": "U.S. Total",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "1390872.81287",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "UT",
+    "stateDescription": "Utah",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "12870.55201",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "VA",
+    "stateDescription": "Virginia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "68556.08201",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "VT",
+    "stateDescription": "Vermont",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "1916.375",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "WA",
+    "stateDescription": "Washington",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "29780.44799",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "WI",
+    "stateDescription": "Wisconsin",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "23426.66799",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "WNC",
+    "stateDescription": "West North Central",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "103537.83697",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "WSC",
+    "stateDescription": "West South Central",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "218257.49003",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "WV",
+    "stateDescription": "West Virginia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "7275.035",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2022",
+    "stateid": "WY",
+    "stateDescription": "Wyoming",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "3610.78998",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "AK",
+    "stateDescription": "Alaska",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "2558.649",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "AL",
+    "stateDescription": "Alabama",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "21844.283",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "AR",
+    "stateDescription": "Arkansas",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "11516.908",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "AZ",
+    "stateDescription": "Arizona",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "29990.064",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "CA",
+    "stateDescription": "California",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "108761.59401",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "CO",
+    "stateDescription": "Colorado",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "20584.46999",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "CT",
+    "stateDescription": "Connecticut",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "11701.168",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "DC",
+    "stateDescription": "District of Columbia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "7043.709",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "DE",
+    "stateDescription": "Delaware",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "4196.263",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "ENC",
+    "stateDescription": "East North Central",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "174951.47199",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "ESC",
+    "stateDescription": "East South Central",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "89069.77901",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "FL",
+    "stateDescription": "Florida",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "93965.07",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "GA",
+    "stateDescription": "Georgia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "45777.026",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "HI",
+    "stateDescription": "Hawaii",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "2784.538",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "IA",
+    "stateDescription": "Iowa",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "12135.097",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "ID",
+    "stateDescription": "Idaho",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "6600.296",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "IL",
+    "stateDescription": "Illinois",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "46923.21",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "IN",
+    "stateDescription": "Indiana",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "22920.92901",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "KS",
+    "stateDescription": "Kansas",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "15356.45102",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "KY",
+    "stateDescription": "Kentucky",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "18685.936",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "LA",
+    "stateDescription": "Louisiana",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "22459.648",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "MA",
+    "stateDescription": "Massachusetts",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "23832.46498",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "MAT",
+    "stateDescription": "Middle Atlantic",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "143045.84118",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "MD",
+    "stateDescription": "Maryland",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "27437.04999",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "ME",
+    "stateDescription": "Maine",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "3948.896",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "MI",
+    "stateDescription": "Michigan",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "36860.868",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "MN",
+    "stateDescription": "Minnesota",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "22093.18901",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "MO",
+    "stateDescription": "Missouri",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "28987.41202",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "MS",
+    "stateDescription": "Mississippi",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "13676.163",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "MT",
+    "stateDescription": "Montana",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "4906.13199",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "MTN",
+    "stateDescription": "Mountain",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "98680.40997",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "NC",
+    "stateDescription": "North Carolina",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "47714.832",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "ND",
+    "stateDescription": "North Dakota",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "6808.31599",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "NE",
+    "stateDescription": "Nebraska",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "9260.421",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "NEW",
+    "stateDescription": "New England",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "49060.84997",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "NH",
+    "stateDescription": "New Hampshire",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "4106.69199",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "NJ",
+    "stateDescription": "New Jersey",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "36137.241",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "NM",
+    "stateDescription": "New Mexico",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "8655.82599",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "NV",
+    "stateDescription": "Nevada",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "12293.815",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "NY",
+    "stateDescription": "New York",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "69920.48818",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "OH",
+    "stateDescription": "Ohio",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "44980.45198",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "OK",
+    "stateDescription": "Oklahoma",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "19999.31201",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "OR",
+    "stateDescription": "Oregon",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "16508.755",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "PA",
+    "stateDescription": "Pennsylvania",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "36988.11201",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "PACC",
+    "stateDescription": "Pacific Contiguous",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "153907.73001",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "PACN",
+    "stateDescription": "Pacific Noncontiguous",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "5343.18699",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "RI",
+    "stateDescription": "Rhode Island",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "3604.518",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "SAT",
+    "stateDescription": "South Atlantic",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "313128.555",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "SC",
+    "stateDescription": "South Carolina",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "21114.32301",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "SD",
+    "stateDescription": "South Dakota",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "4791.689",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "TN",
+    "stateDescription": "Tennessee",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "34863.39701",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "TX",
+    "stateDescription": "Texas",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "147843.23098",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "US",
+    "stateDescription": "U.S. Total",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "1328439.49815",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "UT",
+    "stateDescription": "Utah",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "12206.51",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "VA",
+    "stateDescription": "Virginia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "58723.97799",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "VT",
+    "stateDescription": "Vermont",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "1867.111",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "WA",
+    "stateDescription": "Washington",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "28637.381",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "WI",
+    "stateDescription": "Wisconsin",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "23266.01301",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "WNC",
+    "stateDescription": "West North Central",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "99432.57504",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "WSC",
+    "stateDescription": "West South Central",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "201819.09899",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "WV",
+    "stateDescription": "West Virginia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "7156.30401",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2021",
+    "stateid": "WY",
+    "stateDescription": "Wyoming",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "3443.297",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "AK",
+    "stateDescription": "Alaska",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "2524.11599",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "AL",
+    "stateDescription": "Alabama",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "21307.77501",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "AR",
+    "stateDescription": "Arkansas",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "11110.41599",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "AZ",
+    "stateDescription": "Arizona",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "29128.178",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "CA",
+    "stateDescription": "California",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "107006.347",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "CO",
+    "stateDescription": "Colorado",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "20042.21799",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "CT",
+    "stateDescription": "Connecticut",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "11145.89599",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "DC",
+    "stateDescription": "District of Columbia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "6814.56",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "DE",
+    "stateDescription": "Delaware",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "4082.497",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "ENC",
+    "stateDescription": "East North Central",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "168614.29208",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "ESC",
+    "stateDescription": "East South Central",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "86034.46401",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "FL",
+    "stateDescription": "Florida",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "92493.736",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "GA",
+    "stateDescription": "Georgia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "44301.529",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "HI",
+    "stateDescription": "Hawaii",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "2684.301",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "IA",
+    "stateDescription": "Iowa",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "11605.73805",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "ID",
+    "stateDescription": "Idaho",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "6309.927",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "IL",
+    "stateDescription": "Illinois",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "45486.57701",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "IN",
+    "stateDescription": "Indiana",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "21996.47801",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "KS",
+    "stateDescription": "Kansas",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "14843.31899",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "KY",
+    "stateDescription": "Kentucky",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "18061.357",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "LA",
+    "stateDescription": "Louisiana",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "22398.708",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "MA",
+    "stateDescription": "Massachusetts",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "23120.50002",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "MAT",
+    "stateDescription": "Middle Atlantic",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "139685.44001",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "MD",
+    "stateDescription": "Maryland",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "26451.86401",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "ME",
+    "stateDescription": "Maine",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "3815.653",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "MI",
+    "stateDescription": "Michigan",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "35490.797",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "MN",
+    "stateDescription": "Minnesota",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "21526.67699",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "MO",
+    "stateDescription": "Missouri",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "27931.04698",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "MS",
+    "stateDescription": "Mississippi",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "13185.14299",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "MT",
+    "stateDescription": "Montana",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "4702.35299",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "MTN",
+    "stateDescription": "Mountain",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "95288.35599",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "NC",
+    "stateDescription": "North Carolina",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "45905.051",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "ND",
+    "stateDescription": "North Dakota",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "6641.70001",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "NE",
+    "stateDescription": "Nebraska",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "9090.23901",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "NEW",
+    "stateDescription": "New England",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "47468.75803",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "NH",
+    "stateDescription": "New Hampshire",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "4029.709",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "NJ",
+    "stateDescription": "New Jersey",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "35315.617",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "NM",
+    "stateDescription": "New Mexico",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "8406.88401",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "NV",
+    "stateDescription": "Nevada",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "11983.74",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "NY",
+    "stateDescription": "New York",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "68988.81701",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "OH",
+    "stateDescription": "Ohio",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "43204.16504",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "OK",
+    "stateDescription": "Oklahoma",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "18698.988",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "OR",
+    "stateDescription": "Oregon",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "15748.914",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "PA",
+    "stateDescription": "Pennsylvania",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "35381.00599",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "PACC",
+    "stateDescription": "Pacific Contiguous",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "150062.673",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "PACN",
+    "stateDescription": "Pacific Noncontiguous",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "5208.41699",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "RI",
+    "stateDescription": "Rhode Island",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "3551.262",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "SAT",
+    "stateDescription": "South Atlantic",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "301366.299",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "SC",
+    "stateDescription": "South Carolina",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "20834.372",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "SD",
+    "stateDescription": "South Dakota",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "4696.47501",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "TN",
+    "stateDescription": "Tennessee",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "33480.189",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "TX",
+    "stateDescription": "Texas",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "145167.57699",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "US",
+    "stateDescription": "U.S. Total",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "1287439.5831",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "UT",
+    "stateDescription": "Utah",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "11395.032",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "VA",
+    "stateDescription": "Virginia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "53526.846",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "VT",
+    "stateDescription": "Vermont",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "1805.738",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "WA",
+    "stateDescription": "Washington",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "27307.412",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "WI",
+    "stateDescription": "Wisconsin",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "22436.27501",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "WNC",
+    "stateDescription": "West North Central",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "96335.19504",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "WSC",
+    "stateDescription": "West South Central",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "197375.68898",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "WV",
+    "stateDescription": "West Virginia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "6955.844",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2020",
+    "stateid": "WY",
+    "stateDescription": "Wyoming",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "3320.02399",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "AK",
+    "stateDescription": "Alaska",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "2638.84601",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "AL",
+    "stateDescription": "Alabama",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "23076.47",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "AR",
+    "stateDescription": "Arkansas",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "11948.689",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "AZ",
+    "stateDescription": "Arizona",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "29415.272",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "CA",
+    "stateDescription": "California",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "114279.37299",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "CO",
+    "stateDescription": "Colorado",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "21111.259",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "CT",
+    "stateDescription": "Connecticut",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "12157.78799",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "DC",
+    "stateDescription": "District of Columbia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "7952.305",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "DE",
+    "stateDescription": "Delaware",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "4421.465",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "ENC",
+    "stateDescription": "East North Central",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "180212.261",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "ESC",
+    "stateDescription": "East South Central",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "93078.356",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "FL",
+    "stateDescription": "Florida",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "96566.53203",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "GA",
+    "stateDescription": "Georgia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "47411.823",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "HI",
+    "stateDescription": "Hawaii",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "3057.86601",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "IA",
+    "stateDescription": "Iowa",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "12309.61002",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "ID",
+    "stateDescription": "Idaho",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "6440.943",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "IL",
+    "stateDescription": "Illinois",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "49278.746",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "IN",
+    "stateDescription": "Indiana",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "23517.681",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "KS",
+    "stateDescription": "Kansas",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "15916.325",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "KY",
+    "stateDescription": "Kentucky",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "19611.51",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "LA",
+    "stateDescription": "Louisiana",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "24284.298",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "MA",
+    "stateDescription": "Massachusetts",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "25336.834",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "MAT",
+    "stateDescription": "Middle Atlantic",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "153246.21397",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "MD",
+    "stateDescription": "Maryland",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "28893.33501",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "ME",
+    "stateDescription": "Maine",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "4148.305",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "MI",
+    "stateDescription": "Michigan",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "37860.78299",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "MN",
+    "stateDescription": "Minnesota",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "22904.299",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "MO",
+    "stateDescription": "Missouri",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "30133.114",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "MS",
+    "stateDescription": "Mississippi",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "14238.982",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "MT",
+    "stateDescription": "Montana",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "4956.07999",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "MTN",
+    "stateDescription": "Mountain",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "98069.52701",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "NC",
+    "stateDescription": "North Carolina",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "49173.03801",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "ND",
+    "stateDescription": "North Dakota",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "7035.031",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "NE",
+    "stateDescription": "Nebraska",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "9456.72501",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "NEW",
+    "stateDescription": "New England",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "51502.727",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "NH",
+    "stateDescription": "New Hampshire",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "4280.85401",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "NJ",
+    "stateDescription": "New Jersey",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "38012.68398",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "NM",
+    "stateDescription": "New Mexico",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "9028.861",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "NV",
+    "stateDescription": "Nevada",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "11681.186",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "NY",
+    "stateDescription": "New York",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "75090.82",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "OH",
+    "stateDescription": "Ohio",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "46008.93701",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "OK",
+    "stateDescription": "Oklahoma",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "20085.99101",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "OR",
+    "stateDescription": "Oregon",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "16422.975",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "PA",
+    "stateDescription": "Pennsylvania",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "40142.70999",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "PACC",
+    "stateDescription": "Pacific Contiguous",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "159971.98597",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "PACN",
+    "stateDescription": "Pacific Noncontiguous",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "5696.71202",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "RI",
+    "stateDescription": "Rhode Island",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "3644.482",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "SAT",
+    "stateDescription": "South Atlantic",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "318135.13202",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "SC",
+    "stateDescription": "South Carolina",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "22168.32799",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "SD",
+    "stateDescription": "South Dakota",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "4888.034",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "TN",
+    "stateDescription": "Tennessee",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "36151.394",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "TX",
+    "stateDescription": "Texas",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "142001.52401",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "US",
+    "stateDescription": "U.S. Total",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "1360876.55503",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "UT",
+    "stateDescription": "Utah",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "11860.44901",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "VA",
+    "stateDescription": "Virginia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "53981.176",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "VT",
+    "stateDescription": "Vermont",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "1934.464",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "WA",
+    "stateDescription": "Washington",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "29269.63799",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "WI",
+    "stateDescription": "Wisconsin",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "23546.11399",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "WNC",
+    "stateDescription": "West North Central",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "102643.13802",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "WSC",
+    "stateDescription": "West South Central",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "198320.50202",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "WV",
+    "stateDescription": "West Virginia",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "7567.13",
+    "sales-units": "million kilowatt hours"
+   },
+   {
+    "period": "2019",
+    "stateid": "WY",
+    "stateDescription": "Wyoming",
+    "sectorid": "COM",
+    "sectorName": "commercial",
+    "sales": "3575.477",
+    "sales-units": "million kilowatt hours"
+   }
+  ]
+ },
+ "news": {
+  "kind": "news_feed",
+  "feed": "eia_tie",
+  "source": "U.S. EIA",
+  "cite": "EIA, Today in Energy",
+  "license": "US government work, public domain",
+  "source_url": "https://www.eia.gov/rss/todayinenergy.xml",
+  "retrieved": "2026-12-08",
+  "items": [
+   {
+    "id": "68584",
+    "title": "Pacific Northwest refineries supply transportation fuel across the West Coast",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68584",
+    "date": "Mon, 7 Dec 2026 09:00:00 EST",
+    "desc": "The Pacific Northwest (PNW) is home to one of the West Coast's most important refining centers, supplying Washington and Oregon as well as other West Coast states with transportation fuels such as gasoline, distillate fuel oil, and jet fuel. The PNW's five refineries are all located along Washington's Puget Sound. Combined, their atmospheric distillation capacity totals around 650,000 barrels per calendar day (a measure of capacity under normal operating conditions), about 27% of total refining capacity on the West Coast. This region is also known as Petroleum Administration for Defense District 5 (PADD 5). These refineries' products are distributed throughout the Pacific Northwest via pipeline and barge. Fuels are also shipped by marine vessels to other parts of the West Coast (especially California and Alaska) and exported to other countries."
+   },
+   {
+    "id": "68564",
+    "title": "Natural gas generation set summer record as renewables gained market share",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
+    "date": "Thu, 3 Dec 2026 09:00:00 EST",
+    "desc": "U.S. electric power sector generation reached a record high this summer (June–September), in part because record-high temperatures led to increased space cooling demand. Increases in generation from natural gas and renewables met the elevated demand."
+   },
+   {
+    "id": "68546",
+    "title": "Nevada relies on neighboring states for its transport fuels",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68546",
+    "date": "Wed, 2 Dec 2026 09:00:00 EST",
+    "desc": "Nevada relies on neighboring states to supply its markets with transportation fuels such as gasoline and distillate fuel oil, which is primarily diesel. With only one relatively small refinery, the state's major metropolitan areas are primarily supplied with pipeline fuel shipments from California and Utah."
+   },
+   {
+    "id": "68545",
+    "title": "Hawaii imports fuel to supplement its lone oil refinery",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68545",
+    "date": "Tue, 1 Dec 2026 09:00:00 EST",
+    "desc": "Hawaii has limited in-state refining capacity and is geographically isolated, making it reliant on maritime movements to import crude oil and transportation fuels, particularly jet fuel. Marine movements aren't just critical for supplying the state—they also move transportation fuels between islands."
+   },
+   {
+    "id": "68544",
+    "title": "California is a large and changing fuel market",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68544",
+    "date": "Mon, 30 Nov 2026 09:00:00 EST",
+    "desc": "California is the anchor of the transportation fuels market for the West Coast of the United States—also known as Petroleum Administration for Defense District 5 (PADD 5). Our recently released study on West Coast Transportation Fuel Markets examines the market transformations ongoing in PADD 5 and California's large role within the market."
+   },
+   {
+    "id": "68525",
+    "title": "Global electricity generation more than doubled from 2000 to 2025",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68525",
+    "date": "Fri, 27 Nov 2026 09:00:00 EST",
+    "desc": "The world generated 31.8 trillion kilowatthours (kWh) of electricity in 2025, more than double the 15.1 trillion kWh generated in 2000, according to our recently updated International Energy Statistics data. This growth in global electricity generation is driven by increasing electricity demand from global population and economic growth, and an increase in global median household income."
+   },
+   {
+    "id": "68504",
+    "title": "Almost 60% of primary energy used for electricity is lost to conversion and transmission",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
+    "date": "Wed, 25 Nov 2026 09:00:00 EST",
+    "desc": "In 2025, the United States consumed 34 quadrillion British thermal units (quads) of primary energy to deliver 14 quads of electricity sales to end users, with nearly 60% lost. About 95% of the losses came from converting primary energy into electricity, mostly due to lost heat from burning coal and natural gas. The remaining 5% was lost in the course of delivering electricity across grid infrastructure to homes and businesses."
+   },
+   {
+    "id": "68504",
+    "title": "How does EIA compare different types of energy?",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68504",
+    "date": "Tue, 24 Nov 2026 09:00:00 EST",
+    "desc": "To compare production and consumption across different resources, we convert to a common energy metric, British thermal units (Btu), which typically measures the heat content of the fuels such as petroleum, natural gas, and coal that are burned for energy. For energy sources such as hydropower, wind, solar, and geothermal that aren't combusted to create energy, we apply a constant conversion factor based on the heat content of electricity."
+   },
+   {
+    "id": "cdb90b8406",
+    "title": "Oil flows through Middle East chokepoints increased in the third quarter",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=",
+    "date": "Thu, 19 Nov 2026 09:00:00 EST",
+    "desc": "Collective oil shipments through key chokepoints around the Middle East increased by 19% in the third quarter of 2026 (3Q26), according to our recently published Global Energy Security Data."
+   },
+   {
+    "id": "68484",
+    "title": "U.S. natural gas inventories end injection season above normal levels",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68484",
+    "date": "Wed, 18 Nov 2026 09:00:00 EST",
+    "desc": "Working natural gas in storage in the Lower 48 states ended the natural gas injection season at 3,810 billion cubic feet (Bcf), exceeding the five-year average by almost 2%, according to estimates based on data from our Weekly Natural Gas Storage Report released on November 12. Injection season runs April 1–October 31, the months of typically lower natural gas demand."
+   },
+   {
+    "id": "68464",
+    "title": "How does EIA account for small differences between energy supply and demand data?",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68464",
+    "date": "Tue, 17 Nov 2026 09:00:00 EST",
+    "desc": "EIA uses over 60 surveys to collect data on the U.S. energy sector's supply and demand. In theory, supply and demand should balance. In practice, we often have small differences between our total supply and total demand figures."
+   },
+   {
+    "id": "68445",
+    "title": "Hydropower generation in the Southwest fell to record lows this summer",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68445",
+    "date": "Fri, 13 Nov 2026 09:00:00 EST",
+    "desc": "Prolonged drought conditions affecting the Colorado River Basin led to record low hydropower generation this summer in the Southwestern electricity supply region, which includes Arizona, New Mexico, and small parts of Nevada and California. Hydropower generation from April through August 2026 was 19% lower than during the same period last year and 28% lower than the 10-year average, according to the latest data from our Form EIA-923 survey"
+   },
+   {
+    "id": "68444",
+    "title": "EIA forecasts Alaskan crude oil production to grow 13% in 2027",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68444",
+    "date": "Thu, 12 Nov 2026 09:00:00 EST",
+    "desc": "After decades of decline, crude oil production in Alaska is growing, driven by two projects on Alaska's North Slope. In our latest Short-Term Energy Outlook, we expect a 23,000 barrels per day (b/d) (6%) increase in 2026, followed by a 60,000 b/d (13%) rise in 2027. At a forecast 505,000 b/d in 2027, output would be the most since 2014."
+   },
+   {
+    "id": "68425",
+    "title": "U.S. crude oil imports from Venezuela in July were highest since 2017",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68425",
+    "date": "Fri, 6 Nov 2026 09:00:00 EST",
+    "desc": "In July 2026, U.S. imports of crude oil from Venezuela averaged 701,000 barrels per day (b/d), the most since May 2017, before decreasing to 655,000 b/d in August, according to data published in our Petroleum Supply Monthly"
+   },
+   {
+    "id": "68424",
+    "title": "Refineries have shifted production away from gasoline to middle distillates",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68424",
+    "date": "Thu, 5 Nov 2026 09:00:00 EST",
+    "desc": "Particularly high refinery margins for distillate fuel oil and jet fuel have contributed to shifts in the refinery yields of major products in 2026. Data from our latest Petroleum Supply Monthly—which includes data through August 2026—indicate refinery yields of gasoline have decreased significantly this year to support increased production of distillate fuel oil and jet fuel, sometimes referred to as middle distillates due to their relative cut points in the oil refining process."
+   },
+   {
+    "id": "68404",
+    "title": "Global refinery inputs fell sharply in the second quarter of 2026 before modest recovery",
+    "url": "https://www.eia.gov/todayinenergy/detail.php?id=68404",
+    "date": "Tue, 3 Nov 2026 09:00:00 EST",
+    "desc": "Global crude oil refinery inputs fell by 4.8 million barrels per day (b/d) in the second quarter of 2026 (2Q26), or 6%, following the start of conflict in late February in the Middle East, according to data from Kpler. Throughput then increased by 1.8 million b/d in the third quarter, primarily as refiners in the region adjusted to new trade flows."
+   }
+  ]
+ },
+ "release": {
+  "kind": "dataset_release",
+  "publisher": "U.S. EIA",
+  "cite": "EIA, Electric Power Monthly",
+  "title": "Electric Power Monthly",
+  "period_text": "Data for September 2026",
+  "date_label": "Release Date",
+  "date_raw": "November 24, 2026",
+  "url": "https://www.eia.gov/electricity/monthly/",
+  "hosts": [
+   "eia.gov"
+  ],
+  "license": "US government publication, public domain (EIA 'Copyrights and Reuse': data, files, reports and charts may be used and distributed)",
+  "terms": "https://www.eia.gov/about/copyrights_reuse.php",
+  "terms_checked": "2026-12-08",
+  "retrieved": "2026-12-08",
+  "route": "electricity/retail-sales",
+  "data_key": "eia",
+  "evidence": {
+   "page_url": "https://www.eia.gov/electricity/monthly/",
+   "page_excerpt": "Electric Power Monthly Data for September 2026 Release Date: November 24, 2026",
+   "page_excerpt_sha256": "17278aaa022362db1d461c8a82a523c1338012d4becff3271af8ae654f1fc229",
+   "chapter5_text": "Chapter 5. Sales, Revenue, and Average Price of Electricity 5.1 Sales of Electricity to Ultimate Customers: Total by End-Use Sector Available formats: XLS 5.2 Revenue from Sales of Electricity to Ultimate Customers: Total by End-Use Sector Available formats: XLS Average Price of Electricity to Ultimate Customers: 5.3 Total by End-Use Sector Available formats: XLS Sales of Electricity to Ultimate Customers by 5.4.A End-Use Sector, by State Available formats: XLS 5.4.B End-Use Sector, by State, Year-to-Date Available formats: XLS Revenue from Sales of Electricity to Ultimate Customers by 5.5.A End-Use Sector, by State Available formats: XLS 5.5.B End-Use Sector, by State, Year-to-Date Available formats: XLS Average Price of Electricity to Ultimate Customers by 5.6.A End-Use Sector, by State Available formats: XLS 5.6.B End-Use Sector, by State, Year-to-Date Available formats: XLS Ultimate Customers by 5.7 Number of Ultimate Customers Served by Sector Available formats: XLS 5.8 Number of Ultimate Customers Served by Sector and State Available formats: XLS",
+   "chapter5_sha256": "ea45684ffa7c78b90a767022c8f6b4653ef17392ddc0b8c6ecfc0ca25de777bd",
+   "covers": [
+    "Chapter 5. Sales, Revenue, and Average Price of Electricity",
+    "Sales of Electricity to Ultimate Customers",
+    "by State"
+   ],
+   "api_route_url": "https://api.eia.gov/v2/electricity/retail-sales/",
+   "api_route": {
+    "id": "retail-sales",
+    "name": "Electricity Sales to Ultimate Customers",
+    "description": "Electricity sales to ultimate customer by state and sector (number of customers, average price, revenue, and megawatthours of sales).  \n    Sources: Forms EIA-826, EIA-861, EIA-861M",
+    "startPeriod": "2001-01",
+    "endPeriod": "2026-09"
+   }
+  }
+ }
+}
